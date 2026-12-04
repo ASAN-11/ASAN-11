@@ -85,6 +85,7 @@
 ![arXiv](https://img.shields.io/badge/arXiv-111111?style=for-the-badge&logo=arxiv)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-111111?style=for-the-badge&logo=githubactions)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-111111?style=for-the-badge&logo=huggingface)
+![Supabase](https://img.shields.io/badge/Supabase-111111?style=for-the-badge&logo=supabase)
 
 
 ### Professional Domains
