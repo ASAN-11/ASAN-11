@@ -151,7 +151,7 @@
 <a href="https://leetcode.com/" target="_blank"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
 <a href="https://atcoder.jp/" target="_blank"><img src="https://img.shields.io/badge/AtCoder-222222?style=for-the-badge&logo=atcoder&logoColor=white" /></a>
 <a href="https://www.aicrowd.com/" target="_blank"><img src="https://img.shields.io/badge/AIcrowd-5B48E8?style=for-the-badge&logo=aicrowd&logoColor=white" /></a>
-<a href="https://projecteuler.net/" target="_blank"><img src="https://img.shields.io/badge/%CE%A3%20%20Project_Euler-303030?style=for-the-badge&logo=projecteuler&logoColor=white" /></a>
+<a href="https://projecteuler.net/" target="_blank"><img src="https://img.shields.io/badge/𝚺%20%20Project_Euler-303030?style=for-the-badge&logo=projecteuler&logoColor=white" /></a>
 <a href="https://icpc.global/" target="_blank"><img src="https://img.shields.io/badge/ICPC-00529B?style=for-the-badge&logo=icpc&logoColor=white" /></a>
 <a href="https://github.com/" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 <a href="https://www.worldquant.com/" target="_blank"><img src="https://img.shields.io/badge/WQB-9B7BFF?style=for-the-badge&logoColor=white" /></a>
