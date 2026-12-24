@@ -193,4 +193,4 @@
 
 <img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png"/>
 
-### “From nanoscale intelligence to interstellar systems.” 🚀
+### “From nanoscale intelligence to  systems.” 🚀
